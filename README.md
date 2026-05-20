@@ -15,6 +15,9 @@ The core technical objective of this repository is to decouple conversation stat
 
 * Session State Serialization: Complete thread state serialization to enable stateless backend scaling across distributed databases.
 
+## Architecture
+https://drive.google.com/file/d/12FQowDdNgVbTpSI_WYwWt5BzfRHXOe6L/view?usp=sharing
+
 ## Business & Application Context
 This framework is built for high-touch, multi-vertical digital storefronts, enterprise customer experience (CX) platforms, and omni-channel booking systems where user journeys are naturally non-linear. In a production deployment, it prevents user attrition and cart abandonment caused by rigid chat interfaces. For instance, when a customer mid-way through a high-value transactions suddenly pivots to audit their loyalty point balance, verify baggage weight restrictions, or alter corporate billing credentials, the framework treats these detours as nested sub-dialogues. It fulfills the edge request and immediately returns the user to the exact step of their primary transaction checkout funnel, maintaining all previously extracted payload tokens without requiring the user to repeat themselves.
 
